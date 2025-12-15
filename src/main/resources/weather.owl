@@ -1,0 +1,449 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#"
+     xml:base="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ГЕНЕРИРУЕТ -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ГЕНЕРИРУЕТ">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#МОДЕЛЬ_ПРОГНОЗА"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#КРАТКОСРОЧНЫЙ_ПРОГНОЗ"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЗАВИСИТ_ОТ -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЗАВИСИТ_ОТ">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ИМЕЕТ -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ИМЕЕТ">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОКАЦИЯ"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ИСТОРИЧЕСКИЕ_ДАННЫЕ"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ИМЕЕТ_ЯВЛЕНИЕ -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ИМЕЕТ_ЯВЛЕНИЕ">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПОГОДА"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПОГОДНОЕ_ЯВЛЕНИЕ"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ИСПОЛЬЗУЕТ -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ИСПОЛЬЗУЕТ">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#МЕТЕОСТАНЦИЯ"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#МОДЕЛЬ_ПРОГНОЗА"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ОПИСЫВАЕТ -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ОПИСЫВАЕТ">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ИЗМЕРЕНИЕ"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПОГОДА"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ОСНОВАНА_НА -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ОСНОВАНА_НА">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#МОДЕЛЬ_ПРОГНОЗА"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ИСТОРИЧЕСКИЕ_ДАННЫЕ"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПРЕДНАЗНАЧЕН_ДЛЯ -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПРЕДНАЗНАЧЕН_ДЛЯ">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#КРАТКОСРОЧНЫЙ_ПРОГНОЗ"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОКАЦИЯ"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПРЕДСКАЗЫВАЕТ -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПРЕДСКАЗЫВАЕТ">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#КРАТКОСРОЧНЫЙ_ПРОГНОЗ"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПОГОДА"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПРИНАДЛЕЖИТ -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПРИНАДЛЕЖИТ">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#МЕТЕОСТАНЦИЯ"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОКАЦИЯ"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#СОДЕРЖИТ -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#СОДЕРЖИТ">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ИСТОРИЧЕСКИЕ_ДАННЫЕ"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ИЗМЕРЕНИЕ"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ФИКСИРУЕТ -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ФИКСИРУЕТ">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#МЕТЕОСТАНЦИЯ"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ИЗМЕРЕНИЕ"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#Влажность -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#Влажность">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПОГОДА"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#Давление -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#Давление">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПОГОДА"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#Дата -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#Дата">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ИЗМЕРЕНИЕ"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ДатаПрогноз -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ДатаПрогноз">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПогодноеЯвление -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПогодноеЯвление">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПОГОДНОЕ_ЯВЛЕНИЕ"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#СкоростьВетра -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#СкоростьВетра">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПОГОДА"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#Температура -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#Температура">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПОГОДА"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ИЗМЕРЕНИЕ -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ИЗМЕРЕНИЕ"/>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ИСТОРИЧЕСКИЕ_ДАННЫЕ -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ИСТОРИЧЕСКИЕ_ДАННЫЕ"/>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#КРАТКОСРОЧНЫЙ_ПРОГНОЗ -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#КРАТКОСРОЧНЫЙ_ПРОГНОЗ"/>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОКАЦИЯ -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОКАЦИЯ"/>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#МЕТЕОСТАНЦИЯ -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#МЕТЕОСТАНЦИЯ"/>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#МОДЕЛЬ_ПРОГНОЗА -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#МОДЕЛЬ_ПРОГНОЗА"/>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПОГОДА -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПОГОДА"/>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПОГОДНОЕ_ЯВЛЕНИЕ -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПОГОДНОЕ_ЯВЛЕНИЕ"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ДОЖДЬ -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ДОЖДЬ">
+        <rdf:type rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПОГОДНОЕ_ЯВЛЕНИЕ"/>
+        <ПогодноеЯвление>дождь</ПогодноеЯвление>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОК_А_ИСТОРИЯ_2023-01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОК_А_ИСТОРИЯ_2023-01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ИСТОРИЧЕСКИЕ_ДАННЫЕ"/>
+        <СОДЕРЖИТ rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОК_А_ИЗМ_2023-01-01T09:00"/>
+        <СОДЕРЖИТ rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОК_А_ИЗМ_2023-01-01T10:00"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОКАЦИЯ_А -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОКАЦИЯ_А">
+        <rdf:type rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОКАЦИЯ"/>
+        <ИМЕЕТ rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОК_А_ИСТОРИЯ_2023-01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#МОДЕЛЬ_ЛОК_А -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#МОДЕЛЬ_ЛОК_А">
+        <rdf:type rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#МОДЕЛЬ_ПРОГНОЗА"/>
+        <ОСНОВАНА_НА rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОК_А_ИСТОРИЯ_2023-01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ОБЛАЧНО -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ОБЛАЧНО">
+        <rdf:type rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПОГОДНОЕ_ЯВЛЕНИЕ"/>
+        <ПогодноеЯвление>облачно</ПогодноеЯвление>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#СНЕГ -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#СНЕГ">
+        <rdf:type rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПОГОДНОЕ_ЯВЛЕНИЕ"/>
+        <ПогодноеЯвление>снег</ПогодноеЯвление>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#СОЛНЕЧНО -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#СОЛНЕЧНО">
+        <rdf:type rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПОГОДНОЕ_ЯВЛЕНИЕ"/>
+        <ПогодноеЯвление>солнечно</ПогодноеЯвление>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#СТАНЦИЯ_ЛОК_А -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#СТАНЦИЯ_ЛОК_А">
+        <rdf:type rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#МЕТЕОСТАНЦИЯ"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ТУМАН -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ТУМАН">
+        <rdf:type rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПОГОДНОЕ_ЯВЛЕНИЕ"/>
+        <ПогодноеЯвление>туман</ПогодноеЯвление>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЯСНО -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЯСНО">
+        <rdf:type rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПОГОДНОЕ_ЯВЛЕНИЕ"/>
+        <ПогодноеЯвление>ясно</ПогодноеЯвление>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОК_А_ИЗМ_2023-01-01T09:00 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОК_А_ИЗМ_2023-01-01T09:00">
+        <rdf:type rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ИЗМЕРЕНИЕ"/>
+        <ОПИСЫВАЕТ rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОК_А_ПОГОДА_2023-01-01T09:00"/>
+        <Дата>2023-01-01T09:00</Дата>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОК_А_ИЗМ_2023-01-01T10:00 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОК_А_ИЗМ_2023-01-01T10:00">
+        <rdf:type rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ИЗМЕРЕНИЕ"/>
+        <ОПИСЫВАЕТ rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОК_А_ПОГОДА_2023-01-01T10:00"/>
+        <Дата>2023-01-01T10:00</Дата>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОК_А_ПОГОДА_2023-01-01T09:00 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОК_А_ПОГОДА_2023-01-01T09:00">
+        <rdf:type rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПОГОДА"/>
+        <ИМЕЕТ_ЯВЛЕНИЕ rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#СОЛНЕЧНО"/>
+        <Влажность rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">80.0</Влажность>
+        <Давление rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1010</Давление>
+        <СкоростьВетра rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3.0</СкоростьВетра>
+        <Температура rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">25.0</Температура>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОК_А_ПОГОДА_2023-01-01T10:00 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОК_А_ПОГОДА_2023-01-01T10:00">
+        <rdf:type rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПОГОДА"/>
+        <ИМЕЕТ_ЯВЛЕНИЕ rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЯСНО"/>
+        <Влажность rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">78.0</Влажность>
+        <Давление rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1008</Давление>
+        <СкоростьВетра rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3.0</СкоростьВетра>
+        <Температура rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">24.0</Температура>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОК_А_ПОГОДА_ПРОГН_2023-01-01T09:00 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОК_А_ПОГОДА_ПРОГН_2023-01-01T09:00">
+        <rdf:type rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ПОГОДА"/>
+        <ИМЕЕТ_ЯВЛЕНИЕ rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#СОЛНЕЧНО"/>
+        <Влажность rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">75.0</Влажность>
+        <Давление rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1009</Давление>
+        <СкоростьВетра rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2.1</СкоростьВетра>
+        <Температура rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">18.0</Температура>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОК_А_ПРОГНОЗ_2023-01-01T09:00 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОК_А_ПРОГНОЗ_2023-01-01T09:00">
+        <rdf:type rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#КРАТКОСРОЧНЫЙ_ПРОГНОЗ"/>
+        <ПРЕДСКАЗЫВАЕТ rdf:resource="http://www.semanticweb.org/forge/ontologies/2025/11/untitled-ontology-2#ЛОК_А_ПОГОДА_ПРОГН_2023-01-01T09:00"/>
+        <ДатаПрогноз>2023-01-01T09:00</ДатаПрогноз>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.2.5.20160517-0735) https://github.com/owlcs/owlapi -->
+
